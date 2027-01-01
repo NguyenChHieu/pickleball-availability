@@ -6,7 +6,7 @@
   const HAMLET_PROVIDER_ID = "hamlet-experience";
   const SELECTED_VENUE_KEY = "selectedVenueId";
   const DEFAULT_VENUE_ID = "propickle";
-  const BROADWAY_BOOKING_BASE = "https://clubspark.au/Broadway/Booking/BookByDate";
+  const BROADWAY_BOOKING_BASE = "https://clubspark.au/playpickle/Booking/BookByDate";
   const NORTH_RYDE_WIDGET_ID = "7b9803fef1";
   const NORTH_RYDE_MINDBODY_BASE = `https://go.mindbodyonline.com/book/widgets/appointments/view/${NORTH_RYDE_WIDGET_ID}`;
   const NORTH_RYDE_PUBLIC_BOOKING_URL = "https://www.tennisworldonline.com.au/bookacourt/#bookacourt";
@@ -43,7 +43,7 @@
       bookingUrlBase: BROADWAY_BOOKING_BASE,
       readinessTimeoutMs: 10000,
       readDays: 9,
-      matchUrls: ["https://clubspark.au/Broadway/*"],
+      matchUrls: ["https://clubspark.au/playpickle/*"],
     },
     {
       id: "northryde",
