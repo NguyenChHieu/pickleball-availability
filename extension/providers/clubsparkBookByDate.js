@@ -266,6 +266,14 @@
       }
 
       const currentDateIso = pageDate() || dateIso;
+      // Play Pickle shares the booking page between Broadway and Rhodes.
+      const active = document.querySelectorAll('select option:checked, [aria-selected="true"], [aria-pressed="true"], .active, .resource-name, .resource-title');
+      if (venue.id === "broadway" && Array.from(active).some((node) => {
+        const label = normalizeWhitespace(node.innerText || node.textContent || "");
+        return /rhodes/i.test(label) && !/broadway/i.test(label);
+      })) {
+        throw new Error("Select the Broadway booking sheet before refreshing.");
+      }
       const openSlots = extractOpenSlots();
       const openIntervals = mergeOpenIntervals(openSlots);
       const courtIntervals = sameCourtIntervals(openSlots);

@@ -6,7 +6,7 @@
   "permissions": ["activeTab", "alarms", "scripting", "storage", "tabs"],
   "host_permissions": [
     "https://book.propickle.com.au/*",
-    "https://clubspark.au/Broadway/*",
+    "https://clubspark.au/playpickle/*",
     "https://go.mindbodyonline.com/book/widgets/appointments/view/7b9803fef1/*",
     "https://playtomic.com/*",
     "https://houseofpickle.podplay.app/*",
@@ -27,7 +27,7 @@
       "run_at": "document_idle"
     },
     {
-      "matches": ["https://clubspark.au/Broadway/*"],
+      "matches": ["https://clubspark.au/playpickle/*"],
       "js": ["providers/clubsparkBookByDate.js"],
       "run_at": "document_idle"
     },
